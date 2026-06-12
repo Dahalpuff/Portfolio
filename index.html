@@ -1,0 +1,127 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Portafolio — Diego</title>
+  <link rel="stylesheet" href="style.css">
+  <!-- Font Awesome para íconos de redes sociales -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+</head>
+
+<body>
+
+  <!-- Navbar fija en la parte superior -->
+  <header>
+    <nav>
+      <div class="logo">diego@portafolio:~$</div>
+      <ul>
+        <li><a href="#about">about</a></li>
+        <li><a href="#projects">projects</a></li>
+        <li><a href="#terminal">terminal</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main>
+
+    <!-- Hero: las líneas con clase .typewriter se escriben solas al cargar -->
+    <section class="hero">
+      <div class="terminal">
+        <p class="line">
+          <span class="prompt">$</span>
+          <span class="typewriter" data-text=" whoami"></span>
+        </p>
+        <h1 class="typewriter-block" data-text="Diego Alonso"></h1>
+        <p class="output typewriter-block" data-text="Computer Engineering Student"></p>
+        <p class="line">
+          <span class="prompt">$</span>
+          <span class="typewriter" data-text=" cat goals.txt"></span>
+        </p>
+        <p class="output typewriter-block" data-text="Enthusiast Backend Developer"></p>
+        <!-- Prompt final con cursor parpadeante -->
+        <p class="line" id="final-prompt" style="display:none;">
+          <span class="prompt">$</span>
+          <span class="cursor"></span>
+        </p>
+      </div>
+    </section>
+
+    <!-- Sección de descripción personal -->
+    <section id="about">
+      <h2><span class="section-prefix">~/about$</span> about</h2>
+      <p>
+        I am a Computer Engineering student focused on software development,
+        backend systems, Linux, databases, and DevOps practices.
+      </p>
+      <p>
+        My primary language is Python, and I enjoy building projects that strengthen
+        my programming and problem-solving skills.
+      </p>
+    </section>
+
+    <!-- Sección de proyectos -->
+    <section id="projects">
+      <h2><span class="section-prefix">~/projects$</span> projects</h2>
+
+      <div class="project-card">
+        <h3>Project 01</h3>
+        <p>Short description of project</p>
+      </div>
+
+      <div class="project-card">
+        <h3>Project 02</h3>
+        <p>Short description of project</p>
+      </div>
+
+      <div class="project-card">
+        <h3>Project 03</h3>
+        <p>Short description of project</p>
+      </div>
+
+    </section>
+
+    <!-- Terminal interactivo: acepta comandos del visitante -->
+    <section id="terminal">
+      <h2><span class="section-prefix">~/terminal$</span> terminal</h2>
+      <div class="interactive-terminal">
+
+        <!-- Historial de output -->
+        <div id="terminal-output">
+          <p class="output">Type <span class="highlight">help</span> to see available commands.</p>
+        </div>
+
+        <!-- Línea de input -->
+        <div class="terminal-input-line">
+          <span class="prompt">$</span>
+          <input
+            type="text"
+            id="terminal-input"
+            autocomplete="off"
+            spellcheck="false"
+            autofocus
+            aria-label="Terminal input"
+          />
+        </div>
+
+      </div>
+    </section>
+
+  </main>
+
+  <!-- Barra flotante de contacto, fija en el lado derecho -->
+  <div class="social-bar">
+    <a href="https://github.com/Dahalpuff" target="_blank" aria-label="GitHub">
+      <i class="fa-brands fa-github"></i>
+    </a>
+    <a href="http://linkedin.com/in/diego-antonio-alonso-limon-771665413/" target="_blank" aria-label="LinkedIn">
+      <i class="fa-brands fa-linkedin-in"></i>
+    </a>
+    <a href="mailto:dahalpuff7@gmail.com" aria-label="Email">
+      <i class="fa-solid fa-envelope"></i>
+    </a>
+  </div>
+
+  <script src="main.js"></script>
+</body>
+</html>
